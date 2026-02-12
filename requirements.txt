@@ -1,0 +1,10 @@
+python-arango
+pandas
+numpy
+prophet
+python-dotenv
+joblib
+fastapi
+uvicorn
+python-dotenv
+statsmodels
